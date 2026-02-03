@@ -13,7 +13,7 @@ public:
 	float minHeight; // in meters
 	int minAge;    // in years
 
-	// I created a coonstructor to initialize the ride requirements so that different rides can have different requirements
+	// I created a constructor to initialize the ride requirements so that different rides can have different requirements
 	AmusmentParkRide(float height, int age) {
 		minHeight = height;
 		minAge = age;
